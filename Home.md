@@ -1,10 +1,10 @@
-Welcome to the stanford_ssp wiki!
+# Welcome to the stanford_ssp wiki!
 
-Here is a list of resources for you to get started with developing / using this module.
-
-Example Drupal 7 Website Version:
+### Example Drupal 7 Website Version:
 * For access to the demo website please contact Shea McKinney [sheamck@stanford.edu] @sherakama
 * https://ssp-demo.anchorage.stanford.edu
+
+### Here is a list of resources for you to get started with developing / using this module.
 
 * SAML Authentication at Stanford  
 https://uit.stanford.edu/service/saml
