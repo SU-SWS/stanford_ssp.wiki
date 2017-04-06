@@ -84,7 +84,7 @@ Follow this process if you'd like your work considered for inclusion in the proj
    # Clone your fork of the repo into the current directory
    git clone https://github.com/<your-username>/stanford_ssp
    # Navigate to the newly cloned directory
-   cd decanter
+   cd stanford_ssp
    # Assign the original repo to a remote called "upstream"
    git remote add upstream https://github.com/SU-SWS/stanford_ssp
    ```
